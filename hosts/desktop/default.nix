@@ -40,6 +40,13 @@
 
   zramSwap.enable = true;
 
+  # Xbox One S pad has left stick drift, so this drops all left stick movement
+  services.udev.extraHwdb = ''
+    evdev:input:b0003v045Ep02EA*
+     EVDEV_ABS_00=:::1048576
+     EVDEV_ABS_01=:::1048576
+  '';
+
   services.logind.settings.Login = {
     IdleAction = "ignore";
     IdleActionSec = "0";
