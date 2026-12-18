@@ -39,6 +39,12 @@ in
         "x-scheme-handler/https" = "firefox.desktop";
         "x-scheme-handler/about" = "firefox.desktop";
         "x-scheme-handler/unknown" = "firefox.desktop";
+        "application/x-osu-beatmap-archive" = "osu!.desktop";
+        "application/x-osu-skin-archive" = "osu!.desktop";
+        "application/x-osu-beatmap" = "osu!.desktop";
+        "application/x-osu-storyboard" = "osu!.desktop";
+        "application/x-osu-replay" = "osu!.desktop";
+        "x-scheme-handler/osu" = "osu!.desktop";
       }
       // lib.optionalAttrs (editor == "code") {
         "text/plain" = "code.desktop";

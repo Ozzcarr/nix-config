@@ -8,6 +8,7 @@
     ./hardware.nix
     ./network.nix
     ./nh.nix
+    ./osu.nix
     ./packages.nix
     ./rebuild.nix
     ./security.nix

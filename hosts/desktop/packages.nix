@@ -37,7 +37,6 @@ in
     libreoffice
     microsoft-edge
     nodejs
-    osu-lazer-bin
     teams-for-linux
     # Takes priority over the unwrapped Vesktop from modules/core.
     (lib.hiPrio vesktop)
