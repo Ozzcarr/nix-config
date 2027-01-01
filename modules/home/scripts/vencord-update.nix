@@ -9,7 +9,7 @@ pkgs.writeShellScriptBin "vencord-update" ''
       pkgs.git
       pkgs.libnotify
       pkgs.nodejs
-      pkgs.pnpm
+      pkgs.pnpm_10 # fetches the pnpm version Vencord pins
     ]
   }:''${PATH:-}"
 
