@@ -13,10 +13,6 @@
     swappy
     ydotool
     hyprsunset
-    hyprland-qtutils # needed for banners and ANR messages
-  ];
-  systemd.user.targets.hyprland-session.Unit.Wants = [
-    "xdg-desktop-autostart.target"
   ];
 
   # Auto-switches hyprmoncfg monitor profiles on hotplug/dock/lid events. Not
@@ -47,10 +43,7 @@
     enable = true;
     package = pkgs.hyprland;
     configType = "lua";
-    systemd = {
-      enable = true;
-      enableXdgAutostart = true;
-    };
+    systemd.enable = false;
     xwayland.enable = true;
     settings = { };
     # The monitors require is duplicated from config/ for hyprmoncfg's sake.

@@ -32,7 +32,7 @@ in
       "--no-bold"
     ];
     # Not in defaultOptions, which also apply to Ctrl-R, where entries are not files.
-    fileWidgetOptions = [
+    fileWidget.options = [
       "--preview='bat --style=numbers --color=always --line-range :500 {}'"
       "--preview-window=right:60%:wrap"
     ];

@@ -29,7 +29,7 @@
       Slice = "session.slice";
     };
 
-    Install.WantedBy = [ "hyprland-session.target" ];
+    Install.WantedBy = [ "graphical-session.target" ];
   };
 
   # Quickshell only enables qmlls support if this file exists, then replaces it
